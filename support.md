@@ -4,8 +4,8 @@ title: Support — Hangman Chalk
 
 # Hangman Chalk — Support
 
-A chalkboard word game with 1,567 illustrated words and a robot opponent that
-learns as you play.
+A chalkboard word game with 1,566 words, each with a fact card, and a robot
+opponent that learns as you play.
 
 ## Contact
 
