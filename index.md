@@ -4,8 +4,8 @@ title: Hangman Chalk
 
 # Hangman Chalk: Spelling
 
-A chalkboard word game with **1,567 illustrated words** and a robot opponent
-that learns how you play.
+A chalkboard word game with **1,566 words**, each with a fact card, and a
+robot opponent that learns how you play.
 
 Every word has a hand-drawn picture and a fact card. Word packs follow what
 children are actually taught — Reception sight words, the Key Stage 1 list, and
